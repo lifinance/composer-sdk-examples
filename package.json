@@ -11,7 +11,7 @@
   "scripts": {
     "example": "tsx examples/run.ts",
     "start": "tsx examples/run.ts",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsrs --noEmit",
     "test": "tsx verify/contract.ts"
   },
   "dependencies": {
@@ -24,6 +24,6 @@
   "devDependencies": {
     "@types/node": "^24.19.2",
     "tsx": "^4.20.4",
-    "typescript": "^5.9.2"
+    "tsrs": "7.1.0-rc.2"
   }
 }
